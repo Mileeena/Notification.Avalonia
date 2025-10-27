@@ -15,7 +15,7 @@
         <Title>Mileeena.Notification.Avalonia</Title>
         <Authors>Lary</Authors>
         <RootNamespace>Avalonia.Notification</RootNamespace>
-        <PackageVersion>2.1.2</PackageVersion>
+        <PackageVersion>2.1.3</PackageVersion>
     </PropertyGroup>
     <ItemGroup>
         <AvaloniaResource Include="**\*.xaml">
